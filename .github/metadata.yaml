@@ -1,0 +1,12 @@
+# .github/metadata.yaml
+description: "Swift implementation of the identifiers of the Dutch Basiswettenbestand (BWB), the database behind wetten.overheid.nl."
+topics:
+  - standards
+  - netherlands
+  - bwb
+  - legislation
+  - legal-identifiers
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
