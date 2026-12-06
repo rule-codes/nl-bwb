@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "NL BWB", targets: ["NL BWB"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/nl", branch: "main"),
+        .package(url: "https://github.com/rule-codes/nl", branch: "main")
     ],
     targets: [
         .target(
             name: "NL BWB",
             dependencies: [
-                .product(name: "NL", package: "nl"),
+                .product(name: "NL", package: "nl")
             ]
         ),
         .testTarget(
