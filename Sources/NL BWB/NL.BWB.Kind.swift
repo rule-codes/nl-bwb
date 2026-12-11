@@ -1,5 +1,5 @@
 extension NL.BWB {
-    public enum Kind: Sendable, Hashable, CaseIterable {
+    @frozen public enum Kind: Sendable, Hashable, CaseIterable {
         case regulation
         case treaty
     }
