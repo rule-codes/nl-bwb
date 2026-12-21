@@ -4,6 +4,13 @@ Use this package when you take the identifier of a regulation or treaty in the B
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/nl-bwb", branch: "main")`
+- `.product(name: "NL BWB", package: "nl-bwb")`
+
 ## Products
 
 - `NL BWB` (library)
