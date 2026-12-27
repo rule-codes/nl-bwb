@@ -9,7 +9,7 @@ extension NL.BWB {
         guard let kind = NL.BWB.Kind.allCases.first(where: { "BWB" + String($0.letter) == prefix }) else {
             throw .invalidPrefix(prefix)
         }
-        guard bytes.dropFirst(4).allSatisfy((UInt8(ascii: "0")...UInt8(ascii: "9")).contains) else {
+        guard bytes.dropFirst(4).allSatisfy({ $0 >= UInt8(ascii: "0") && $0 <= UInt8(ascii: "9") }) else {
             throw .invalidCharacter
         }
         self.value = String(text)
